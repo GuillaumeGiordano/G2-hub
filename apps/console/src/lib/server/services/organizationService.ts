@@ -135,6 +135,12 @@ export async function updateOrganization(
 export async function deleteOrganization(actor: Actor, id: string): Promise<string> {
 	if (!actor.isSuperadmin) throw forbidden();
 	if (!(await orgRepo.findOrganizationById(id))) throw notFound('Organisation introuvable.');
+	return removeOrganization(id);
+}
+
+/** The deletion itself, for the console (superadmin) and the internal API (§46): its files leave
+ *  the storage first, then the organization and everything it holds. */
+export async function removeOrganization(id: string): Promise<string> {
 	await purgeObjects(await fileRepo.listFilesForPurge(id));
 	const logoKey = (await orgRepo.findOrganizationProfile(id))?.logoKey;
 	if (logoKey) await storage.deleteObjects('PUBLIC', [logoKey]);
