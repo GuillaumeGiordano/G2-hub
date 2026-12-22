@@ -1,5 +1,9 @@
 <script lang="ts">
-	import { Alert, EmptyState, GallerySection, HeroSection, ThemeToggle } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { ThemeToggle } from '@g2-hub/ui/components/ui/theme-toggle/index.js';
+	import GallerySection from '$lib/components/sections/GallerySection.svelte';
+	import HeroSection from '$lib/components/sections/HeroSection.svelte';
 	import { ImageOff } from '@lucide/svelte';
 	import type { PageData } from './$types';
 

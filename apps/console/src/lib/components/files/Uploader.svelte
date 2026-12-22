@@ -2,7 +2,9 @@
 	import { page } from '$app/state';
 	import { orgPath } from '$lib/utils/orgPath';
 	import { invalidateAll } from '$app/navigation';
-	import { Badge, FileInput, Progress } from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { FileInput } from '@g2-hub/ui/components/ui/file-input/index.js';
+	import { Progress } from '@g2-hub/ui/components/ui/progress/index.js';
 	import { ACCEPT_ATTRIBUTE, uploadRefusal } from '$lib/records/files';
 	import type { UploadTicket } from '$lib/viewmodels/file';
 

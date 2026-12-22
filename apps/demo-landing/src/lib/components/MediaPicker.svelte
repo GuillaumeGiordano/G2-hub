@@ -4,7 +4,12 @@
 </script>
 
 <script lang="ts">
-	import { Alert, Button, Input, Modal, Pagination, Select } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Pagination } from '@g2-hub/ui/components/ui/pagination/index.js';
+	import { Select } from '@g2-hub/ui/components/ui/select/index.js';
 	import { Images } from '@lucide/svelte';
 
 	// « Choisir dans la médiathèque » — copy this component into a client site's back-office. It

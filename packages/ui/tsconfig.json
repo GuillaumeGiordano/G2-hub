@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "ES2022",
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"noEmit": true,
+		"verbatimModuleSyntax": true,
+		// Ambient `$app/*` modules: some components (SearchFilters) use SvelteKit navigation.
+		"types": ["@sveltejs/kit"],
+		"paths": {
+			"#ui/*": ["./src/lib/*"]
+		}
+	},
+	"include": ["src"]
+}

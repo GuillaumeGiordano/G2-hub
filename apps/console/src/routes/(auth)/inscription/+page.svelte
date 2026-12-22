@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import { page } from '$app/state';
-	import { Alert, Button, Checkbox, Input } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Checkbox } from '@g2-hub/ui/components/ui/checkbox/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
 	import { UserPlus } from '@lucide/svelte';
 	import { SIGNUP_LINK_VALID_HOURS } from '$lib/constants';
 	import { signupSchema } from '$lib/schemas/signup';

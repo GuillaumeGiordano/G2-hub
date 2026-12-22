@@ -1,6 +1,11 @@
 <script lang="ts">
 	import { invalidateAll } from '$app/navigation';
-	import { Card, Input, Button, Alert, Badge, toast } from '@guillaumeg/ui';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { toast } from '@g2-hub/ui/stores/toast.svelte.js';
 	import { ShieldCheck, ShieldAlert } from '@lucide/svelte';
 	import { authClient } from '$lib/auth-client';
 

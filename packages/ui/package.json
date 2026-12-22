@@ -1,0 +1,25 @@
+{
+	"name": "@g2-hub/ui",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#ui/*": "./src/lib/*"
+	},
+	"exports": {
+		"./*": "./src/lib/*"
+	},
+	"peerDependencies": {
+		"@sveltejs/kit": "^2.63.0",
+		"svelte": "^5.56.1"
+	},
+	"devDependencies": {
+		"@sveltejs/kit": "^2.63.0",
+		"svelte": "^5.56.1",
+		"tailwindcss": "^4.3.1",
+		"typescript": "^6.0.3"
+	},
+	"dependencies": {
+		"@lucide/svelte": "^1.94.0"
+	}
+}

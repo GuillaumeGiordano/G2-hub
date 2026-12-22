@@ -1,5 +1,5 @@
 import type { SubmitFunction } from '@sveltejs/kit';
-import { toast } from '@guillaumeg/ui';
+import { toast } from '@g2-hub/ui/stores/toast.svelte.js';
 import type { FieldErrors } from './fieldErrors.svelte';
 
 type ActionData = Record<string, unknown>;

@@ -1,0 +1,254 @@
+/* ==========================================================================
+   DESIGN TOKENS — modifier ici pour personnaliser par client
+   ========================================================================== */
+
+:root {
+  /* -------------------------------------------------------------------
+     COULEURS — FOND
+     ------------------------------------------------------------------- */
+  --bg-base: #ffffff; /* fond principal de la page            */
+  --bg-subtle: #f8fafc; /* sidebar, header                      */
+  --bg-muted: #f1f5f9; /* preview stage, zones grisées         */
+  --bg-hover: #e2e8f0; /* survol d'éléments interactifs        */
+
+  /* -------------------------------------------------------------------
+     COULEURS — BORDURES
+     ------------------------------------------------------------------- */
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  /* -------------------------------------------------------------------
+     COULEURS — TEXTE
+     ------------------------------------------------------------------- */
+  --text-base: #1e293b; /* texte principal                      */
+  --text-muted: #475569; /* texte secondaire                     */
+  --text-subtle: #94a3b8; /* texte tertiaire, placeholders        */
+  --text-heading: #0f172a; /* titres                               */
+
+  /* -------------------------------------------------------------------
+     COULEURS — SÉMANTIQUES (état, feedback)
+     ------------------------------------------------------------------- */
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --danger-fg: #ffffff;
+  --danger-subtle: #fee2e2;
+  --danger-subtle-fg: #991b1b;
+
+  --success: #22c55e;
+  --success-fg: #166534;
+  --success-subtle: #dcfce7;
+  --success-subtle-fg: #14532d;
+
+  --warning: #f59e0b;
+  --warning-fg: #92400e;
+  --warning-subtle: #fef3c7;
+  --warning-subtle-fg: #78350f;
+
+  --info: #3b82f6;
+  --info-fg: #1d4ed8;
+  --info-subtle: #dbeafe;
+  --info-subtle-fg: #1e40af;
+
+  /* -------------------------------------------------------------------
+     COULEURS — PRIMAIRE (changer ici pour adapter à un client)
+     ------------------------------------------------------------------- */
+  --primary: #2563eb; /* couleur d'accentuation principale  */
+  --primary-hover: #1d4ed8; /* hover sur éléments primaires       */
+  --primary-fg: #ffffff; /* texte sur fond primaire            */
+  --primary-subtle: #dbeafe; /* fond primaire léger                */
+  --primary-subtle-fg: #1d4ed8; /* texte sur fond primaire léger      */
+  /* Accent used as text color on the page backgrounds (links, active items).
+     Palettes darken it when the accent itself is too light to read. */
+  --primary-text: var(--primary);
+
+  /* -------------------------------------------------------------------
+     COLORS — SECONDARY (the "30 %": contrasted sections)
+     ------------------------------------------------------------------- */
+  --secondary: #0f172a;
+  --secondary-fg: #f8fafc;
+
+  /* -------------------------------------------------------------------
+     COULEURS — FOOTER (sombre par défaut, indépendant du thème)
+     ------------------------------------------------------------------- */
+  --footer-bg: #0f172a;
+  --footer-text: #cbd5e1;
+  --footer-text-muted: #94a3b8;
+  --footer-text-subtle: #475569;
+  --footer-border: #1e293b;
+  --footer-brand: #ffffff;
+
+  /* -------------------------------------------------------------------
+     SURFACES — the material of cards, panels, menus, bars and fields.
+     Styles (glass, neumorphism, clay…) override these tokens; the defaults
+     keep the flat look, so on their own they change nothing.
+     Shadows default to "0 0 #0000" (invisible) rather than "none" so they can
+     be appended to another shadow: box-shadow: var(--shadow-lg), var(--surface-highlight).
+     ------------------------------------------------------------------- */
+  --surface-opacity: 100%; /* background opacity of panels and bars (glass: ~60%) */
+  --surface-backdrop: none; /* backdrop-filter of panels and bars (glass: blur) */
+  --surface-highlight: 0 0 #0000; /* extra shadow on panels (glass light edge…) */
+  --field-inset: 0 0 #0000; /* inner shadow of fields (neumorphism: pressed in) */
+  --control-depth: 0 0 #0000; /* extra shadow on buttons (clay, skeuo…) */
+
+  /* -------------------------------------------------------------------
+     FORME
+     ------------------------------------------------------------------- */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-full: 9999px;
+
+  /* -------------------------------------------------------------------
+     OMBRES
+     ------------------------------------------------------------------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* -------------------------------------------------------------------
+     TYPOGRAPHIE
+     ------------------------------------------------------------------- */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Fira Code", "Cascadia Code", Consolas, monospace;
+
+  /* -------------------------------------------------------------------
+     TRANSITIONS
+     ------------------------------------------------------------------- */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.25s ease;
+
+  /* -------------------------------------------------------------------
+     NAVIGATION
+     ------------------------------------------------------------------- */
+  --nav-height: 64px;
+  --header-height: 64px;
+}
+
+/* ==========================================================================
+   MODE SOMBRE — les composants basculent automatiquement
+   ========================================================================== */
+
+.dark {
+  --bg-base: #0f172a;
+  --bg-subtle: #1e293b;
+  --bg-muted: #1e293b;
+  --bg-hover: #334155;
+
+  --border: #334155;
+  --border-strong: #475569;
+
+  --text-base: #f1f5f9;
+  --text-muted: #94a3b8;
+  --text-subtle: #64748b;
+  --text-heading: #f8fafc;
+
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --primary-fg: #ffffff;
+  --primary-subtle: #1e3a8a;
+  --primary-subtle-fg: #93c5fd;
+
+  /* Status text on a dark page or a tinted dark background (alerts, toasts) */
+  --danger-subtle: #450a0a;
+  --danger-subtle-fg: #fca5a5;
+  --success-fg: #4ade80;
+  --success-subtle: #052e16;
+  --success-subtle-fg: #86efac;
+  --warning-fg: #fbbf24;
+  --warning-subtle: #451a03;
+  --warning-subtle-fg: #fcd34d;
+  --info-fg: #60a5fa;
+  --info-subtle: #172554;
+  --info-subtle-fg: #93c5fd;
+
+  --secondary: #020617;
+
+  /* Le footer devient encore plus sombre en dark mode */
+  --footer-bg: #020617;
+  --footer-border: #0f172a;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY — overridden by the styles
+   ========================================================================== */
+
+:root {
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+  --leading-base: 1.6;
+  --font-size-base: 16px;
+  /* Text typed into a field (Input, Select, Textarea, NumberInput, search fields…). */
+  --field-font-size: 14px;
+}
+
+/* iOS zooms into any field whose text is under 16px as soon as it is touched, and the page stays
+   zoomed: it looks wider than the screen, cut on the right. Touch screens get 16px fields. */
+@media (pointer: coarse) {
+  :root {
+    --field-font-size: 16px;
+  }
+}
+
+/* ==========================================================================
+   ACCESSIBILITY — baseline every style keeps
+   ========================================================================== */
+
+/* Reduced motion: transitions become instant (styles repeat this after their own timings). */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0.01ms;
+    --transition-base: 0.01ms;
+  }
+}
+
+/* Visible keyboard focus everywhere, even where a style hides edges (neumorphism, glass).
+   :where() keeps it at zero specificity, so a component's own focus style still wins. */
+:where(:focus-visible) {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   SCROLLBARS — thin, in the theme colors (light, dark, every palette)
+   ========================================================================== */
+
+:root {
+  --scrollbar-thumb: color-mix(in srgb, var(--text-muted) 45%, transparent);
+  --scrollbar-track: transparent;
+}
+
+/* scrollbar-color is inherited: set once on the page, it reaches every scroll container. */
+html {
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* scrollbar-width is not inherited; :where() keeps it overridable by any component. */
+:where(*) {
+  scrollbar-width: thin;
+}
+
+/* ==========================================================================
+   FONTS — overridden by the styles (src/lib/styles/styles/<id>.css)
+   ========================================================================== */
+
+:root {
+  --font-display: var(--font-sans);
+  --font-body: var(--font-sans);
+  --tracking-body: 0em;
+}
+
+/* Apply display font to all headings globally */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display, inherit);
+}
+
+/* Apply tracking globally — cascades via inheritance */
+html {
+  letter-spacing: var(--tracking-body);
+}

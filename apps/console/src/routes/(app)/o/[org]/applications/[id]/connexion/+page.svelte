@@ -3,7 +3,16 @@
 	import { orgPath } from '$lib/utils/orgPath';
 	import { tick } from 'svelte';
 	import { enhance } from '$app/forms';
-	import { Alert, Badge, Breadcrumb, Button, Card, CopyButton, Input, Modal, RadioGroup, TagInput } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Breadcrumb } from '@g2-hub/ui/components/ui/breadcrumb/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { CopyButton } from '@g2-hub/ui/components/ui/copy-button/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { RadioGroup } from '@g2-hub/ui/components/ui/radio-group/index.js';
+	import { TagInput } from '@g2-hub/ui/components/ui/tag-input/index.js';
 	import { KeyRound, LogIn, Power, RefreshCw, Save } from '@lucide/svelte';
 	import PageTabs from '$lib/components/PageTabs.svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';

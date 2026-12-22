@@ -1,7 +1,10 @@
 <script lang="ts">
-	import { Card, Input, Button, Alert } from '@guillaumeg/ui';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
 	import { KeyRound } from '@lucide/svelte';
-	import { toast } from '@guillaumeg/ui';
+	import { toast } from '@g2-hub/ui/stores/toast.svelte.js';
 	import { authClient } from '$lib/auth-client';
 
 	let currentPassword = $state('');

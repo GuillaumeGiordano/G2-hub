@@ -1,7 +1,10 @@
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
-	import { Alert, Button, Input, ThemeToggle } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { ThemeToggle } from '@g2-hub/ui/components/ui/theme-toggle/index.js';
 	import { ShieldCheck } from '@lucide/svelte';
 	import { authClient } from '$lib/auth-client';
 	import { safeRedirect } from '$lib/utils/redirect';
