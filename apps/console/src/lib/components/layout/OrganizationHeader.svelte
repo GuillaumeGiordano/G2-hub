@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { Badge } from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
 	import { ArrowLeft } from '@lucide/svelte';
 	import PageTabs from '$lib/components/PageTabs.svelte';
 	import { superadminOrganizationTabs } from '$lib/records/navigation';

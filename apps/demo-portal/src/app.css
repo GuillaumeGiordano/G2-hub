@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '@guillaumeg/ui/styles/tokens.css'; /* base tokens + blue theme by default */
+@import '@g2-hub/ui/styles/tokens.css'; /* base tokens + blue theme by default (shared UI package) */
 
 @custom-variant dark (&:where(.dark, .dark *));
 

@@ -1,6 +1,9 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { Alert, Badge, Button, Card } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
 	import { Images, LogIn, LogOut, Settings, UserRound, Wheat } from '@lucide/svelte';
 	import { portalRoleLabel } from '$lib/roles';
 	import type { PageData } from './$types';

@@ -2,18 +2,15 @@
 	import { orgPath } from '$lib/utils/orgPath';
 	import { enhance } from '$app/forms';
 	import { page } from '$app/state';
-	import {
-		Alert,
-		Badge,
-		Button,
-		ButtonAction,
-		ButtonActionItem,
-		EmptyState,
-		Input,
-		Modal,
-		Table,
-		TagInput
-	} from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { ButtonAction, ButtonActionItem } from '@g2-hub/ui/components/ui/button-action/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
+	import { TagInput } from '@g2-hub/ui/components/ui/tag-input/index.js';
 	import { AppWindow, EllipsisVertical, Pencil, Plus, Trash2 } from '@lucide/svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';
 	import { applicationSchema, applicationUpdateSchema } from '$lib/schemas/application';

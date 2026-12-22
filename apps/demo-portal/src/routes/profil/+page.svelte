@@ -1,7 +1,13 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import type { SubmitFunction } from '@sveltejs/kit';
-	import { Alert, Avatar, Badge, Button, Card, EmptyState, FileInput } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Avatar } from '@g2-hub/ui/components/ui/avatar/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { FileInput } from '@g2-hub/ui/components/ui/file-input/index.js';
 	import { ArrowLeft, FileText, ImageUp, LogIn, Trash2, Upload } from '@lucide/svelte';
 	import type { ActionData, PageData } from './$types';
 

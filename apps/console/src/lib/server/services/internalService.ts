@@ -4,7 +4,8 @@ import * as fileRepo from '$lib/server/repositories/fileRepository';
 import { HubError, notFound } from '$lib/server/errors';
 import { formatBytes } from '$lib/records/organization';
 import * as userRepo from '$lib/server/repositories/userRepository';
-import { createOrganizationWithOwner } from './organizationService';
+import * as membershipRepo from '$lib/server/repositories/membershipRepository';
+import { createOrganizationWithOwner, removeOrganization } from './organizationService';
 import { MEMBER_SUBJECT_PREFIX } from '$lib/records/sso';
 import { internalOrganizationCreateSchema, internalPlanSchema } from '$lib/schemas/internal';
 import { firstIssue } from '$lib/schemas/apiFile';
@@ -135,4 +136,45 @@ export async function updatePlan(id: string, body: unknown): Promise<InternalOrg
 		});
 	}
 	return getOrganization(id);
+}
+
+// ─── Purge of an inactive prospect (§46) ──────────────────────────────────────
+
+/**
+ * DELETE /api/internal/v1/organizations/:id — g2-erp purges a prospect inactive for 12 months. Only
+ * an organization WITHOUT any offer (a prospect's): one with Auth or Storage is a client's, refused
+ * (409) whatever the caller says.
+ */
+export async function deleteProspectOrganization(id: string): Promise<{ deleted: true }> {
+	const org = await orgRepo.findOrganizationById(id);
+	if (!org) throw notFound('Organisation introuvable.');
+	if (org.authEnabled || org.storageEnabled) {
+		throw new HubError("Cette organisation a une offre active : elle n'est pas supprimée.", { status: 409 });
+	}
+	await removeOrganization(id);
+	return { deleted: true };
+}
+
+/**
+ * DELETE /api/internal/v1/accounts/:sub — the account of a purged prospect (`sub` as « Se connecter
+ * avec G2 Hub » sends it). Refused (409) for a superadmin and for an account still member of an
+ * organization: it is someone else's Admin too.
+ */
+export async function deleteProspectAccount(sub: string): Promise<{ deleted: true }> {
+	const userId = sub.startsWith(MEMBER_SUBJECT_PREFIX) ? sub.slice(MEMBER_SUBJECT_PREFIX.length) : '';
+	const role = userId ? await userRepo.findUserRole(userId) : null;
+	if (!role) throw notFound('Compte introuvable.');
+	if (role.role === 'superadmin') throw new HubError("Un compte superadmin n'est jamais supprimé ici.", { status: 409 });
+	if ((await membershipRepo.findMembershipsOfUser(userId)).length > 0) {
+		throw new HubError('Ce compte appartient encore à une organisation.', { status: 409 });
+	}
+	try {
+		await userRepo.deleteUser(userId);
+	} catch (err) {
+		if (err instanceof Prisma.PrismaClientKnownRequestError) {
+			throw new HubError("Ce compte est encore lié à des données : il n'est pas supprimé.", { status: 409 });
+		}
+		throw err;
+	}
+	return { deleted: true };
 }

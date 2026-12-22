@@ -1,7 +1,9 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import { page } from '$app/state';
-	import { Alert, Button, Input } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
 	import { KeyRound } from '@lucide/svelte';
 	import { PASSWORD_RESET_VALID_MINUTES } from '$lib/records/appUsers';
 	import { passwordForgotSchema } from '$lib/schemas/appUser';

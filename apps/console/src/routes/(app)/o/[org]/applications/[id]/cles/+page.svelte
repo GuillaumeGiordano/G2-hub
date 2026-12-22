@@ -3,21 +3,18 @@
 	import { tick } from 'svelte';
 	import { enhance } from '$app/forms';
 	import { page } from '$app/state';
-	import {
-		Alert,
-		Badge,
-		Breadcrumb,
-		Button,
-		ButtonAction,
-		ButtonActionItem,
-		Card,
-		CopyButton,
-		EmptyState,
-		Input,
-		Modal,
-		RadioGroup,
-		Table
-	} from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Breadcrumb } from '@g2-hub/ui/components/ui/breadcrumb/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { ButtonAction, ButtonActionItem } from '@g2-hub/ui/components/ui/button-action/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { CopyButton } from '@g2-hub/ui/components/ui/copy-button/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { RadioGroup } from '@g2-hub/ui/components/ui/radio-group/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
 	import { Ban, EllipsisVertical, KeyRound, Plus } from '@lucide/svelte';
 	import PageTabs from '$lib/components/PageTabs.svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';

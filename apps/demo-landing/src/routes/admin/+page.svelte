@@ -1,7 +1,17 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import { invalidateAll } from '$app/navigation';
-	import { Alert, Badge, Button, Card, EmptyState, FileInput, Input, Progress, Select, Table, Textarea } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { FileInput } from '@g2-hub/ui/components/ui/file-input/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Progress } from '@g2-hub/ui/components/ui/progress/index.js';
+	import { Select } from '@g2-hub/ui/components/ui/select/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
+	import { Textarea } from '@g2-hub/ui/components/ui/textarea/index.js';
 	import { ImagePlus, Plus, Trash2 } from '@lucide/svelte';
 	import MediaPicker, { type PickedMedia } from '$lib/components/MediaPicker.svelte';
 	import type { CreationRow } from './+page.server';

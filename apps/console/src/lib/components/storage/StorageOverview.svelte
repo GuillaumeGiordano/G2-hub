@@ -1,7 +1,12 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { orgPath } from '$lib/utils/orgPath';
-	import { Alert, Badge, Button, Card, Progress, Table } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { Progress } from '@g2-hub/ui/components/ui/progress/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
 	import { ArrowUpCircle } from '@lucide/svelte';
 	import { fileKindLabel } from '$lib/records/files';
 	import { formatBytes, usageLevelColor } from '$lib/records/organization';

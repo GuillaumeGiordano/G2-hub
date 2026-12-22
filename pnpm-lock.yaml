@@ -19,9 +19,9 @@ importers:
       '@g2-hub/db':
         specifier: workspace:*
         version: link:../../packages/db
-      '@guillaumeg/ui':
-        specifier: github:GuillaumeGiordano/my-components
-        version: https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)
+      '@g2-hub/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@lucide/svelte':
         specifier: ^1.22.0
         version: 1.55.0(svelte@5.57.2)
@@ -89,12 +89,12 @@ importers:
 
   apps/demo-landing:
     dependencies:
+      '@g2-hub/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@g2/hub-client':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@guillaumeg/ui':
-        specifier: github:GuillaumeGiordano/my-components
-        version: https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)
       '@lucide/svelte':
         specifier: ^1.22.0
         version: 1.55.0(svelte@5.57.2)
@@ -132,12 +132,12 @@ importers:
 
   apps/demo-portal:
     dependencies:
+      '@g2-hub/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
       '@g2/hub-client':
         specifier: workspace:*
         version: link:../../packages/sdk
-      '@guillaumeg/ui':
-        specifier: github:GuillaumeGiordano/my-components
-        version: https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)
       '@lucide/svelte':
         specifier: ^1.22.0
         version: 1.55.0(svelte@5.57.2)
@@ -203,6 +203,25 @@ importers:
 
   packages/sdk:
     devDependencies:
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+
+  packages/ui:
+    dependencies:
+      '@lucide/svelte':
+        specifier: ^1.94.0
+        version: 1.94.0(svelte@5.57.2)
+    devDependencies:
+      '@sveltejs/kit':
+        specifier: ^2.63.0
+        version: 2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15))
+      svelte:
+        specifier: ^5.56.1
+        version: 5.57.2
+      tailwindcss:
+        specifier: ^4.3.1
+        version: 4.3.3
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -540,13 +559,6 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@guillaumeg/ui@https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae}
-    version: 0.5.0
-    peerDependencies:
-      '@sveltejs/kit': ^2.0.0
-      svelte: ^5.0.0
-
   '@img/colour@1.1.0':
     resolution: {integrity: sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ==}
     engines: {node: '>=18'}
@@ -727,6 +739,11 @@ packages:
 
   '@lucide/svelte@1.55.0':
     resolution: {integrity: sha512-CTxJ3qbkDK2oCW1VJYKhqAUfOongRJqc9YWmJZn8E06QpCU7i5yAnUny4h/zMNy/iYpMtGiJDRSb6AVIornuXg==}
+    peerDependencies:
+      svelte: ^5
+
+  '@lucide/svelte@1.94.0':
+    resolution: {integrity: sha512-mS8AiC38M0lZ25gve4k4Fyw9K5ATWZlcbTOSRoaXsxqXTcVH0Xkxek7Pdk84Kac3sl7FXQn1wK/ItvCFD4ufyg==}
     peerDependencies:
       svelte: ^5
 
@@ -1259,6 +1276,9 @@ packages:
   '@smithy/core@3.35.2':
     resolution: {integrity: sha512-ejTukBuP/Pg3t9N8Ux+0zKsXeHWm7p6W3HbXFOyltKasSxZwCFmvTut7kBdZSCF3m9y1bXXyVu6p2xuMFcsTyQ==}
     engines: {node: '>=18.0.0'}
+    deprecated: |-
+      Deprecated due to a bug in custom logger data redaction. Upgrade to the latest version. If you used a custom logger with this
+        version, review your logs and rotate any credentials or other secrets. See https://github.com/aws/aws-sdk-js-v3/issues/8393.
 
   '@smithy/credential-provider-imds@4.5.2':
     resolution: {integrity: sha512-A9uSdn72ozbRUSit0eib0TW7nXuNPlaeM0zcGkJ+nE6tFcSDbnmtwoxbTCFBukVQcszDAyvsd7+rTduPTXpygg==}
@@ -3041,12 +3061,6 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@guillaumeg/ui@https://codeload.github.com/GuillaumeGiordano/my-components/tar.gz/d566b5e56ef7c34939ee8f1cee6b7e405f838fae(@sveltejs/kit@2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)':
-    dependencies:
-      '@lucide/svelte': 1.55.0(svelte@5.57.2)
-      '@sveltejs/kit': 2.70.3(@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.2)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)))(svelte@5.57.2)(typescript@6.0.3)(vite@8.3.4(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15))
-      svelte: 5.57.2
-
   '@img/colour@1.1.0': {}
 
   '@img/sharp-darwin-arm64@0.35.5':
@@ -3173,6 +3187,10 @@ snapshots:
       '@jridgewell/sourcemap-codec': 1.6.0
 
   '@lucide/svelte@1.55.0(svelte@5.57.2)':
+    dependencies:
+      svelte: 5.57.2
+
+  '@lucide/svelte@1.94.0(svelte@5.57.2)':
     dependencies:
       svelte: 5.57.2
 

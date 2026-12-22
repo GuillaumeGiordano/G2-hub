@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { EmptyState } from '@guillaumeg/ui';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
 	import { Building2 } from '@lucide/svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';
 	import type { PageData } from './$types';

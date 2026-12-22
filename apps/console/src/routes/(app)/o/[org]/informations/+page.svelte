@@ -1,6 +1,12 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
-	import { Badge, Button, Card, FileInput, Input, Progress, Select } from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { FileInput } from '@g2-hub/ui/components/ui/file-input/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Progress } from '@g2-hub/ui/components/ui/progress/index.js';
+	import { Select } from '@g2-hub/ui/components/ui/select/index.js';
 	import { AppWindow, ArrowLeftRight, Building, ImageUp, Save, Trash2, Users } from '@lucide/svelte';
 	import PageTabs from '$lib/components/PageTabs.svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';

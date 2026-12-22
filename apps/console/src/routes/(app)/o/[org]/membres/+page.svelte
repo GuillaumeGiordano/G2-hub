@@ -2,16 +2,13 @@
 	import { tick } from 'svelte';
 	import { enhance } from '$app/forms';
 	import { navigating, page } from '$app/state';
-	import {
-		Badge,
-		Button,
-		ButtonAction,
-		ButtonActionItem,
-		Input,
-		Modal,
-		SearchFilters,
-		Table
-	} from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { ButtonAction, ButtonActionItem } from '@g2-hub/ui/components/ui/button-action/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { SearchFilters } from '@g2-hub/ui/components/ui/search-filters/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
 	import {
 		EllipsisVertical,
 		KeyRound,

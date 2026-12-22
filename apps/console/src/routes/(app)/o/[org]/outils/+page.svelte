@@ -1,6 +1,9 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
-	import { Badge, Button, Card, EmptyState } from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
 	import { ExternalLink, LayoutGrid, LayoutDashboard, Power, Wrench } from '@lucide/svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';
 	import { toastEnhance } from '$lib/utils/toastEnhance';

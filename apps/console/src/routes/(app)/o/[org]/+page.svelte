@@ -1,5 +1,8 @@
 <script lang="ts">
-	import { Button, Card, EmptyState, Progress } from '@guillaumeg/ui';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Card } from '@g2-hub/ui/components/ui/card/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { Progress } from '@g2-hub/ui/components/ui/progress/index.js';
 	import { AppWindow, Building2, Users } from '@lucide/svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';
 	import { orgPath } from '$lib/utils/orgPath';

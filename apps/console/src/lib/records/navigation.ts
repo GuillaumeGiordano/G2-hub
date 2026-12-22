@@ -1,5 +1,5 @@
 // Single source of truth for the console navigation. The AppShell filters it for the current user
-// and renders the @guillaumeg/ui <Sidebar> (desktop) and the mobile drawer. Add a link HERE only.
+// and renders the shared UI <Sidebar> (desktop) and the mobile drawer. Add a link HERE only.
 import type { Component } from 'svelte';
 import { orgPath } from '$lib/utils/orgPath';
 import { isPlatformApplication, type PlatformAccess } from '$lib/records/platform';

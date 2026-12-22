@@ -3,7 +3,13 @@
 	import { orgPath } from '$lib/utils/orgPath';
 	import { enhance } from '$app/forms';
 	import { goto } from '$app/navigation';
-	import { Alert, Badge, Button, CopyButton, Input, Modal, Textarea } from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { CopyButton } from '@g2-hub/ui/components/ui/copy-button/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Textarea } from '@g2-hub/ui/components/ui/textarea/index.js';
 	import { ChevronLeft, ChevronRight, Download, FolderOpen, Trash2 } from '@lucide/svelte';
 	import { fileKindLabel } from '$lib/records/files';
 	import { formatBytes } from '$lib/records/organization';

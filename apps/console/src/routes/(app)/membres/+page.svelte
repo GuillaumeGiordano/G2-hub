@@ -3,19 +3,16 @@
 	import { enhance } from '$app/forms';
 	import { goto } from '$app/navigation';
 	import { navigating, page } from '$app/state';
-	import {
-		Badge,
-		Button,
-		ButtonAction,
-		ButtonActionItem,
-		EmptyState,
-		Input,
-		Modal,
-		Pagination,
-		SearchFilters,
-		SelectSearchMulti,
-		Table
-	} from '@guillaumeg/ui';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { ButtonAction, ButtonActionItem } from '@g2-hub/ui/components/ui/button-action/index.js';
+	import { EmptyState } from '@g2-hub/ui/components/ui/empty-state/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Pagination } from '@g2-hub/ui/components/ui/pagination/index.js';
+	import { SearchFilters } from '@g2-hub/ui/components/ui/search-filters/index.js';
+	import { SelectSearchMulti } from '@g2-hub/ui/components/ui/select-search-multi/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
 	import {
 		Building2,
 		EllipsisVertical,

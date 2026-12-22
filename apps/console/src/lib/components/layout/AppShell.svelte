@@ -3,7 +3,11 @@
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import { LogOut, Menu, Network } from '@lucide/svelte';
-	import { Button, Modal, Sidebar, StandardLayout, ThemeToggle } from '@guillaumeg/ui';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Sidebar } from '@g2-hub/ui/components/ui/sidebar/index.js';
+	import { StandardLayout } from '@g2-hub/ui/components/ui/standard-layout/index.js';
+	import { ThemeToggle } from '@g2-hub/ui/components/ui/theme-toggle/index.js';
 	import { isNavItemActive, NAV, resolveNavItem, type NavContext } from '$lib/records/navigation';
 	import { labelForRole } from '$lib/records/roles';
 	import { authClient } from '$lib/auth-client';

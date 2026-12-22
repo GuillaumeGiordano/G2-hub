@@ -31,7 +31,7 @@
 		"@aws-sdk/client-s3": "^3.1149.0",
 		"@aws-sdk/s3-request-presigner": "^3.1149.0",
 		"@g2-hub/db": "workspace:*",
-		"@guillaumeg/ui": "github:GuillaumeGiordano/my-components",
+		"@g2-hub/ui": "workspace:*",
 		"@lucide/svelte": "^1.22.0",
 		"better-auth": "^1.6.23",
 		"jose": "^6.2.12",

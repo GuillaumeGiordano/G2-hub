@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { onMount, type Snippet } from 'svelte';
-	import { theme } from '@guillaumeg/ui';
+	import { theme } from '@g2-hub/ui/theme.svelte.js';
 	import '../app.css';
 
 	let { children }: { children: Snippet } = $props();

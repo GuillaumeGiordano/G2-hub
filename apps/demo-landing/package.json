@@ -24,7 +24,7 @@
 	},
 	"dependencies": {
 		"@g2/hub-client": "workspace:*",
-		"@guillaumeg/ui": "github:GuillaumeGiordano/my-components",
+		"@g2-hub/ui": "workspace:*",
 		"@lucide/svelte": "^1.22.0"
 	}
 }

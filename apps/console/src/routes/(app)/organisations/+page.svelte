@@ -3,20 +3,17 @@
 	import { goto } from '$app/navigation';
 	import { orgPath } from '$lib/utils/orgPath';
 	import { navigating, page } from '$app/state';
-	import {
-		Alert,
-		Badge,
-		Button,
-		ButtonAction,
-		ButtonActionItem,
-		Input,
-		Modal,
-		Pagination,
-		SearchFilters,
-		Select,
-		Switch,
-		Table
-	} from '@guillaumeg/ui';
+	import { Alert } from '@g2-hub/ui/components/ui/alert/index.js';
+	import { Badge } from '@g2-hub/ui/components/ui/badge/index.js';
+	import { Button } from '@g2-hub/ui/components/ui/button/index.js';
+	import { ButtonAction, ButtonActionItem } from '@g2-hub/ui/components/ui/button-action/index.js';
+	import { Input } from '@g2-hub/ui/components/ui/input/index.js';
+	import { Modal } from '@g2-hub/ui/components/ui/modal/index.js';
+	import { Pagination } from '@g2-hub/ui/components/ui/pagination/index.js';
+	import { SearchFilters } from '@g2-hub/ui/components/ui/search-filters/index.js';
+	import { Select } from '@g2-hub/ui/components/ui/select/index.js';
+	import { Switch } from '@g2-hub/ui/components/ui/switch/index.js';
+	import { Table } from '@g2-hub/ui/components/ui/table/index.js';
 	import { ArrowRight, EllipsisVertical, Pencil, Plus, Trash2 } from '@lucide/svelte';
 	import OfferBadges from '$lib/components/OfferBadges.svelte';
 	import SuperTitle from '$lib/components/SuperTitle.svelte';
